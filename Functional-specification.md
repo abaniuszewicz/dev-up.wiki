@@ -12,3 +12,5 @@ Developers via their profiles can be either found by other users or find project
 * user can create post to indicate they are looking for project / team,
 * user can message each other
 
+# Brief mock up 
+
